@@ -1,15 +1,8 @@
 {
   "market": {
-    "last_window_end": "2026-11-28T04:23:16+00:00"
+    "last_window_end": "2026-11-30T03:50:01+00:00"
   },
   "picks": [
-    {
-      "call": "accumulate",
-      "catalyst": "UnitedHealth Group (UNH) topped Q3 estimates and hiked its 2026 profit outlook to at least $20.50 per share on Tue 13 Oct",
-      "date": "2026-10-14",
-      "price": 377.76,
-      "ticker": "UNH"
-    },
     {
       "call": "accumulate",
       "catalyst": "Deutsche Bank upgraded Walmart to Buy and raised its price target.",
@@ -604,6 +597,27 @@
       "date": "2026-11-28",
       "price": 358.54,
       "ticker": "AAPL"
+    },
+    {
+      "call": "accumulate",
+      "catalyst": "SpaceX and Tesla near all-stock merger deal, WSJ reports (Mon 30 Nov 03:32 UTC)",
+      "date": "2026-11-30",
+      "price": 400.0,
+      "ticker": "TSLA"
+    },
+    {
+      "call": "hold",
+      "catalyst": "IonQ's revenue soars 336% amid quantum computing (Sun 29 Nov 17:25 UTC)",
+      "date": "2026-11-30",
+      "price": 24.97,
+      "ticker": "IONQ"
+    },
+    {
+      "call": "hold",
+      "catalyst": "Goldman Sachs raises Vertex Pharmaceuticals price target to $725 (Sun 29 Nov 07:24 UTC)",
+      "date": "2026-11-30",
+      "price": 534.57,
+      "ticker": "VRTX"
     }
   ],
   "portfolio": {
@@ -1060,5 +1074,5 @@
       ]
     }
   },
-  "updated": "2026-11-28T04:26:36+00:00"
+  "updated": "2026-11-30T03:51:39+00:00"
 }
