@@ -1,22 +1,8 @@
 {
   "market": {
-    "last_window_end": "2026-11-30T03:50:01+00:00"
+    "last_window_end": "2026-12-01T11:19:04+00:00"
   },
   "picks": [
-    {
-      "call": "accumulate",
-      "catalyst": "Deutsche Bank upgraded Walmart to Buy and raised its price target.",
-      "date": "2026-10-16",
-      "price": 117.87,
-      "ticker": "WMT"
-    },
-    {
-      "call": "hold",
-      "catalyst": "Netflix Chief Content Officer Bela Bajaria is leaving and will be replaced by Peter Rice, former Disney executive.",
-      "date": "2026-10-16",
-      "price": 72.61,
-      "ticker": "NFLX"
-    },
     {
       "call": "accumulate",
       "catalyst": "International Seaways leverages share price in Bruton takeover deal (Fri 16 Oct 13:28 UTC)",
@@ -618,6 +604,27 @@
       "date": "2026-11-30",
       "price": 534.57,
       "ticker": "VRTX"
+    },
+    {
+      "call": "accumulate",
+      "catalyst": "Summit Therapeutics surged +92.00% on Tue 01 Dec after its experimental lung cancer drug outperformed Merck's Keytruda in a global Phase 3 trial, helping patien",
+      "date": "2026-12-01",
+      "price": 20.41,
+      "ticker": "SMMT"
+    },
+    {
+      "call": "hold",
+      "catalyst": "Tesla shares rose +3.43% on Tue 01 Dec as reports emerged that SpaceX and Tesla are closing in on a merger to consolidate Elon Musk\u2019s empire.",
+      "date": "2026-12-01",
+      "price": 413.73,
+      "ticker": "TSLA"
+    },
+    {
+      "call": "accumulate",
+      "catalyst": "Bloom Energy stock soared +18.03% on Tue 01 Dec following reports that SpaceX could be its next big customer, with SpaceX planning to use Bloom fuel cells for i",
+      "date": "2026-12-01",
+      "price": 192.42,
+      "ticker": "BE"
     }
   ],
   "portfolio": {
@@ -1074,5 +1081,5 @@
       ]
     }
   },
-  "updated": "2026-11-30T03:51:39+00:00"
+  "updated": "2026-12-01T11:21:32+00:00"
 }
