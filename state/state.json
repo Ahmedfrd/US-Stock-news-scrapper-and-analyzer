@@ -1,15 +1,8 @@
 {
   "market": {
-    "last_window_end": "2026-12-01T11:19:04+00:00"
+    "last_window_end": "2026-12-02T17:55:32+00:00"
   },
   "picks": [
-    {
-      "call": "accumulate",
-      "catalyst": "International Seaways leverages share price in Bruton takeover deal (Fri 16 Oct 13:28 UTC)",
-      "date": "2026-10-17",
-      "price": 109.99,
-      "ticker": "INSW"
-    },
     {
       "call": "accumulate",
       "catalyst": "Microsoft's Azure Turbo: Beat on Revenue and Earnings, Raised Growth Guidance, Stock Jumped 15% (Sun 18 Oct 00:21 UTC)",
@@ -625,6 +618,20 @@
       "date": "2026-12-01",
       "price": 192.42,
       "ticker": "BE"
+    },
+    {
+      "call": "hold",
+      "catalyst": "Reported earnings that crushed its own guidance, causing the stock to soar 28% on Dec. 2",
+      "date": "2026-12-02",
+      "price": 52.1595,
+      "ticker": "GTLB"
+    },
+    {
+      "call": "avoid",
+      "catalyst": "Customer additions slowed despite an earnings beat, driving a 17% tumble in shares on Dec. 2",
+      "date": "2026-12-02",
+      "price": 280.08,
+      "ticker": "MDB"
     }
   ],
   "portfolio": {
@@ -1081,5 +1088,5 @@
       ]
     }
   },
-  "updated": "2026-12-01T11:21:32+00:00"
+  "updated": "2026-12-02T17:58:13+00:00"
 }
