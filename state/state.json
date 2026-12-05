@@ -1,22 +1,8 @@
 {
   "market": {
-    "last_window_end": "2026-12-04T11:20:58+00:00"
+    "last_window_end": "2026-12-05T03:56:01+00:00"
   },
   "picks": [
-    {
-      "call": "accumulate",
-      "catalyst": "Bernstein Upgrades to Outperform (Mon 19 Oct 19:35 UTC)",
-      "date": "2026-10-20",
-      "price": 260.36,
-      "ticker": "DDOG"
-    },
-    {
-      "call": "hold",
-      "catalyst": "Phase 3 Bitopertin Trial Meets Primary and Secondary Endpoints (Mon 19 Oct 12:48 UTC)",
-      "date": "2026-10-20",
-      "price": 78.93,
-      "ticker": "IRON"
-    },
     {
       "call": "accumulate",
       "catalyst": "Salesforce (CRM) to acquire Braze in a $5.66 billion all-cash deal (Tue 20 Oct 17:25 UTC)",
@@ -639,22 +625,32 @@
       "date": "2026-12-03",
       "price": 302.75,
       "ticker": "ZS"
+    },
+    {
+      "call": "avoid",
+      "catalyst": "Delayed 10-Q filing, missed SEC deadline, and CEO Jensen Huang's House testimony on management failings on Dec 05, 2026",
+      "date": "2026-12-05",
+      "price": 138.81,
+      "ticker": "NVDA"
+    },
+    {
+      "call": "hold",
+      "catalyst": "Q3 revenue rise of 9.6% and raised full-year guidance reported on Dec 04, 2026",
+      "date": "2026-12-05",
+      "price": 88.28,
+      "ticker": "DOCU"
+    },
+    {
+      "call": "hold",
+      "catalyst": "Q3 earnings beat expectations and a raised retail outlook announced on Dec 04, 2026",
+      "date": "2026-12-05",
+      "price": 673.89,
+      "ticker": "ULTA"
     }
   ],
   "portfolio": {
     "verdicts": {
       "ELS": [
-        {
-          "call": "hold",
-          "conviction": "low",
-          "date": "2026-10-10",
-          "pointers": [
-            "Stock showed a modest rebound this week, outperforming the benchmark slightly.",
-            "UBS lowered price target to $67, but maintained a 'Buy' rating, creating mixed signals.",
-            "Strong profitability metrics (ROE 22.9%, net margin 25.6%) continue to support fundamentals."
-          ],
-          "price": 59.01
-        },
         {
           "call": "hold",
           "conviction": "low",
@@ -731,20 +727,19 @@
             "Valuation remains stretched with high PEG and negative earnings growth, limiting upside."
           ],
           "price": 63.53
-        }
-      ],
-      "HLAL": [
+        },
         {
           "call": "hold",
           "conviction": "medium",
-          "date": "2026-10-10",
+          "date": "2026-12-05",
           "pointers": [
-            "HLAL underperformed its benchmark this week, breaking a recent trend of outperformance.",
-            "Apple's reported iPhone order reductions could impact a significant holding.",
-            "Strong volume and continued positive momentum (RSI 62.1, above SMAs) still support the fund."
+            "ELS outperformed the benchmark slightly this week with above-average volume, holding steady near the 200-day moving average.",
+            "Stretched valuation metrics and negative earnings growth offset high profit quality scores, capping near-term upside potential."
           ],
-          "price": 75.914
-        },
+          "price": 63.68
+        }
+      ],
+      "HLAL": [
         {
           "call": "hold",
           "conviction": "medium",
@@ -821,20 +816,20 @@
             "Alphabet's Q4 search revenue is tracking below consensus, and Broadcom chip orders were trimmed, impacting sentiment."
           ],
           "price": 66.9
+        },
+        {
+          "call": "hold",
+          "conviction": "medium",
+          "date": "2026-12-05",
+          "pointers": [
+            "HLAL declined 0.67% this week, underperforming a flat benchmark due to heavy tech and semiconductor pressure.",
+            "Nvidia delayed its quarterly filing amid executive investigations, weighing heavily on key semiconductor holdings.",
+            "Broadcom dropped ahead of earnings despite strong consensus expectations, increasing near-term tech volatility."
+          ],
+          "price": 66.45
         }
       ],
       "LLY": [
-        {
-          "call": "accumulate",
-          "conviction": "medium",
-          "date": "2026-10-10",
-          "pointers": [
-            "Strong pipeline updates for Zepbound, Foundayo, and retatrutide reinforce long-term growth prospects.",
-            "Stock gained 3.19% this week, outperforming benchmark, with volume near average and RSI improving.",
-            "Despite a large shareholder sale, analyst price targets are rising, suggesting continued upside."
-          ],
-          "price": 1179.27
-        },
         {
           "call": "accumulate",
           "conviction": "medium",
@@ -911,20 +906,20 @@
             "Despite pricing pressure on key drugs, strong volume growth continues to drive revenue."
           ],
           "price": 1392.38
+        },
+        {
+          "call": "accumulate",
+          "conviction": "medium",
+          "date": "2026-12-05",
+          "pointers": [
+            "Fresh oncology readouts for Jaypirca and Inluriyo broaden pipeline potential beyond core GLP-1 treatments.",
+            "BofA top ranking and impending Innovation Day focus investor attention on robust R&D strategy and capital allocation.",
+            "Strong volume growth offsets realized price erosion, keeping fundamental momentum intact ahead of key catalysts."
+          ],
+          "price": 1424.07
         }
       ],
       "SPRE": [
-        {
-          "call": "reduce",
-          "conviction": "high",
-          "date": "2026-10-10",
-          "pointers": [
-            "SPRE continued its underperformance this week, lagging its benchmark by over 1.2 percentage points.",
-            "The fund's RSI, though up slightly, remains deeply oversold at 22.7, signaling persistent selling pressure.",
-            "Goodman faced negative news regarding a data center setback, impacting a key holding."
-          ],
-          "price": 18.66
-        },
         {
           "call": "hold",
           "conviction": "medium",
@@ -1001,20 +996,20 @@
             "Goodman Industrial Trust's constitution amendment and positive sentiment around Welltower and Sun Communities are supportive."
           ],
           "price": 18.97
+        },
+        {
+          "call": "hold",
+          "conviction": "medium",
+          "date": "2026-12-05",
+          "pointers": [
+            "SPRE gained +0.21% this week, slightly outperforming the broader benchmark by +0.24 pts.",
+            "Equinix expanded its data center footprint in Mexico, highlighting continued infrastructure demand.",
+            "Weyerhaeuser advanced timberland portfolio optimization via strategic non-core asset divestitures."
+          ],
+          "price": 19.01
         }
       ],
       "UMMA": [
-        {
-          "call": "reduce",
-          "conviction": "medium",
-          "date": "2026-10-10",
-          "pointers": [
-            "UMMA significantly underperformed its benchmark this week, dropping -2.12% while the benchmark gained +1.16%.",
-            "RSI fell from 56.9 to 48.8, and the price closed below its SMA50, indicating weakening momentum.",
-            "Despite positive news for some tech holdings, the ETF saw heavy selling pressure with 1.65x average volume."
-          ],
-          "price": 36.97
-        },
         {
           "call": "reduce",
           "conviction": "medium",
@@ -1091,9 +1086,20 @@
             "Despite some investor selling in Taiwan Semiconductor, strong demand for AI chips from Nvidia and ASML remains a tailwind."
           ],
           "price": 32.9
+        },
+        {
+          "call": "hold",
+          "conviction": "medium",
+          "date": "2026-12-05",
+          "pointers": [
+            "UMMA outperformed this week with a 2.83% gain, driven by strength in tech and a chip rally lifting Asian markets.",
+            "Volume surged to 1.44x the 20-day average, reflecting renewed buying interest as RSI recovered from oversold levels toward 48.9.",
+            "Key holdings like Samsung and SK Hynix benefited from positive tech and robotics catalysts."
+          ],
+          "price": 33.83
         }
       ]
     }
   },
-  "updated": "2026-12-04T11:27:19+00:00"
+  "updated": "2026-12-05T04:00:37+00:00"
 }
