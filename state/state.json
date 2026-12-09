@@ -1,29 +1,8 @@
 {
   "market": {
-    "last_window_end": "2026-12-08T07:56:29+00:00"
+    "last_window_end": "2026-12-09T07:16:57+00:00"
   },
   "picks": [
-    {
-      "call": "accumulate",
-      "catalyst": "Lycia Therapeutics Soars 47% in Nasdaq Debut on \u201cUpsized\u201d $318 Million IPO (Fri 23 Oct 20:02 UTC)",
-      "date": "2026-10-24",
-      "price": 102.56,
-      "ticker": "NDAQ"
-    },
-    {
-      "call": "accumulate",
-      "catalyst": "Scalpers offer Apple iPhone Duo buyers hundreds extra outside Beijing launch (Fri 23 Oct 20:06 UTC)",
-      "date": "2026-10-24",
-      "price": 347.725,
-      "ticker": "AAPL"
-    },
-    {
-      "call": "hold",
-      "catalyst": "Autoliv signals $1.2b operating cash flow and ~10.5% adjusted operating margin for 2026 while cutting CapEx to ~4% of sales (Fri 23 Oct 22:18 UTC)",
-      "date": "2026-10-24",
-      "price": 114.67,
-      "ticker": "ALV"
-    },
     {
       "call": "accumulate",
       "catalyst": "JP Morgan raises UnitedHealth price target to $524, keeps Overweight (Sun 25 Oct 12:16 UTC)",
@@ -604,6 +583,20 @@
       "date": "2026-12-07",
       "price": 31.89,
       "ticker": "S"
+    },
+    {
+      "call": "accumulate",
+      "catalyst": "Announced a 5-point proposal from Brad Smith on December 9.",
+      "date": "2026-12-09",
+      "price": 476.88,
+      "ticker": "MSFT"
+    },
+    {
+      "call": "accumulate",
+      "catalyst": "Posted a Q4 earnings beat and strong fiscal guidance on December 9.",
+      "date": "2026-12-09",
+      "price": 419.81,
+      "ticker": "SNPS"
     }
   ],
   "portfolio": {
@@ -1059,5 +1052,5 @@
       ]
     }
   },
-  "updated": "2026-12-08T07:57:04+00:00"
+  "updated": "2026-12-09T07:19:51+00:00"
 }
