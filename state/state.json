@@ -1,6 +1,6 @@
 {
   "market": {
-    "last_window_end": "2026-12-09T07:16:57+00:00"
+    "last_window_end": "2026-12-10T10:55:32+00:00"
   },
   "picks": [
     {
@@ -597,6 +597,27 @@
       "date": "2026-12-09",
       "price": 419.81,
       "ticker": "SNPS"
+    },
+    {
+      "call": "accumulate",
+      "catalyst": "Broadcom forecast revenue to double, citing 245% AI\u2011chip revenue growth (10 Dec)",
+      "date": "2026-12-10",
+      "price": 316.37,
+      "ticker": "AVGO"
+    },
+    {
+      "call": "hold",
+      "catalyst": "Earnings beat drives stock surge 28% (10 Dec)",
+      "date": "2026-12-10",
+      "price": 26.38,
+      "ticker": "CHWY"
+    },
+    {
+      "call": "buy",
+      "catalyst": "CEO Jensen Huang salary slashed to $1 amid SEC investigation (10 Dec)",
+      "date": "2026-12-10",
+      "price": 132.82,
+      "ticker": "NVDA"
     }
   ],
   "portfolio": {
@@ -1052,5 +1073,5 @@
       ]
     }
   },
-  "updated": "2026-12-09T07:19:51+00:00"
+  "updated": "2026-12-10T10:58:41+00:00"
 }
