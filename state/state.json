@@ -1,29 +1,8 @@
 {
   "market": {
-    "last_window_end": "2026-12-10T10:55:32+00:00"
+    "last_window_end": "2026-12-11T11:50:38+00:00"
   },
   "picks": [
-    {
-      "call": "accumulate",
-      "catalyst": "JP Morgan raises UnitedHealth price target to $524, keeps Overweight (Sun 25 Oct 12:16 UTC)",
-      "date": "2026-10-26",
-      "price": 418.09,
-      "ticker": "UNH"
-    },
-    {
-      "call": "hold",
-      "catalyst": "Apple seeks more iPhone Duo supplies amid strong demand for debut foldable- report (Sun 25 Oct 23:40 UTC)",
-      "date": "2026-10-26",
-      "price": 347.725,
-      "ticker": "AAPL"
-    },
-    {
-      "call": "hold",
-      "catalyst": "Canaccord Genuity cuts Rollins price target to $36, keeps Hold rating (Sun 25 Oct 12:43 UTC)",
-      "date": "2026-10-26",
-      "price": 34.82,
-      "ticker": "ROL"
-    },
     {
       "call": "hold",
       "catalyst": "Range Resources was among the market cap stock movers on Mon 26 Oct.",
@@ -618,6 +597,27 @@
       "date": "2026-12-10",
       "price": 132.82,
       "ticker": "NVDA"
+    },
+    {
+      "call": "buy",
+      "catalyst": "BofA and Mizuho raised their price targets to $538 and $570 respectively following an EPS guidance beat.",
+      "date": "2026-12-11",
+      "price": 425.25,
+      "ticker": "HUM"
+    },
+    {
+      "call": "accumulate",
+      "catalyst": "Ciena shares sank 11.61% after reporting an inventory-driven earnings miss despite a revenue beat.",
+      "date": "2026-12-11",
+      "price": 233.57,
+      "ticker": "CIEN"
+    },
+    {
+      "call": "accumulate",
+      "catalyst": "JPMorgan upgraded the stock and raised its price target to $200 based on strong Daily Active User (DAU) growth.",
+      "date": "2026-12-11",
+      "price": 157.59,
+      "ticker": "DUOL"
     }
   ],
   "portfolio": {
@@ -1073,5 +1073,5 @@
       ]
     }
   },
-  "updated": "2026-12-10T10:58:41+00:00"
+  "updated": "2026-12-11T11:54:40+00:00"
 }
