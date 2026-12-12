@@ -1,15 +1,8 @@
 {
   "market": {
-    "last_window_end": "2026-12-11T11:50:38+00:00"
+    "last_window_end": "2026-12-12T12:00:47+00:00"
   },
   "picks": [
-    {
-      "call": "hold",
-      "catalyst": "Range Resources was among the market cap stock movers on Mon 26 Oct.",
-      "date": "2026-10-27",
-      "price": 53.56,
-      "ticker": "RRC"
-    },
     {
       "call": "accumulate",
       "catalyst": "Analyst upgrade (Tue 27 Oct)",
@@ -618,22 +611,32 @@
       "date": "2026-12-11",
       "price": 157.59,
       "ticker": "DUOL"
+    },
+    {
+      "call": "buy",
+      "catalyst": "Fiscal Q4 revenue rose 97% alongside guidance reaching $38.7 billion",
+      "date": "2026-12-12",
+      "price": 350.8,
+      "ticker": "AVGO"
+    },
+    {
+      "call": "hold",
+      "catalyst": "Q1FY27 net loss narrowing to $4.2M and a management promise of positive free cash flow",
+      "date": "2026-12-12",
+      "price": 3.45,
+      "ticker": "SFIX"
+    },
+    {
+      "call": "hold",
+      "catalyst": "Strong holiday sales momentum and broadening growth reported on Dec. 11",
+      "date": "2026-12-12",
+      "price": 161.28,
+      "ticker": "SHOP"
     }
   ],
   "portfolio": {
     "verdicts": {
       "ELS": [
-        {
-          "call": "hold",
-          "conviction": "low",
-          "date": "2026-10-17",
-          "pointers": [
-            "Stock outperformed benchmark this week, gaining 2.99% against a declining market.",
-            "Analyst price targets were trimmed by Barclays and RBC, but ratings remained positive.",
-            "Strong profitability metrics (ROE 22.9%, net margin 25.6%) continue to underpin fundamentals."
-          ],
-          "price": 61.21
-        },
         {
           "call": "hold",
           "conviction": "medium",
@@ -709,20 +712,20 @@
             "Stretched valuation metrics and negative earnings growth offset high profit quality scores, capping near-term upside potential."
           ],
           "price": 63.68
-        }
-      ],
-      "HLAL": [
+        },
         {
           "call": "hold",
           "conviction": "medium",
-          "date": "2026-10-17",
+          "date": "2026-12-12",
           "pointers": [
-            "HLAL significantly underperformed its benchmark this week, driven by weakness in chipmakers and cloud stocks.",
-            "The fund's RSI dropped to 48.6, indicating a loss of momentum, and volume was below average.",
-            "Despite the weekly dip, the fund remains in an uptrend, trading above its 50 and 200-day SMAs."
+            "ELS outperformed the broader benchmark this week despite a 2.21% pullback, showing relative resilience.",
+            "Morgan Stanley lowered its price target to $58, falling below the current share price and capping momentum.",
+            "Stretched valuation metrics like a 4.34 PEG and negative earnings growth continue to offset high profit quality scores."
           ],
-          "price": 74.594
-        },
+          "price": 62.27
+        }
+      ],
+      "HLAL": [
         {
           "call": "hold",
           "conviction": "medium",
@@ -799,20 +802,20 @@
             "Broadcom dropped ahead of earnings despite strong consensus expectations, increasing near-term tech volatility."
           ],
           "price": 66.45
+        },
+        {
+          "call": "hold",
+          "conviction": "medium",
+          "date": "2026-12-12",
+          "pointers": [
+            "HLAL fell 3.24% this week, slightly lagging the broader benchmark amid ongoing tech sector volatility.",
+            "RSI dipped to 36.8, approaching oversold territory as the fund tests support levels near 62.68.",
+            "Top tech holdings face scrutiny over AI valuations, though megacap leaders remain structurally well-positioned."
+          ],
+          "price": 64.3
         }
       ],
       "LLY": [
-        {
-          "call": "accumulate",
-          "conviction": "medium",
-          "date": "2026-10-17",
-          "pointers": [
-            "EMA endorsement for Foundayo expands market access for Lilly's oral GLP-1, complementing Zepbound's success.",
-            "New study suggests GLP-1s may slow aging, potentially broadening the addressable market for Lilly's drugs.",
-            "Strong weekly performance (+7.01%) indicates continued market confidence in Lilly's growth trajectory."
-          ],
-          "price": 1257.03
-        },
         {
           "call": "accumulate",
           "conviction": "medium",
@@ -889,20 +892,20 @@
             "Strong volume growth offsets realized price erosion, keeping fundamental momentum intact ahead of key catalysts."
           ],
           "price": 1424.07
+        },
+        {
+          "call": "accumulate",
+          "conviction": "medium",
+          "date": "2026-12-12",
+          "pointers": [
+            "FDA approval of Foundayo (orforglipron) provides a massive catalyst with a once-daily oral GLP-1 pill for type 2 diabetes.",
+            "Lilly announced higher dividends and larger share repurchase authorizations this week, demonstrating strong capital return policies.",
+            "The stock pulled back 3.46% alongside broader market weakness, offering an attractive entry point into fundamental strength."
+          ],
+          "price": 1374.86
         }
       ],
       "SPRE": [
-        {
-          "call": "hold",
-          "conviction": "medium",
-          "date": "2026-10-17",
-          "pointers": [
-            "SPRE outperformed its benchmark this week, showing a slight recovery after prolonged underperformance.",
-            "RSI increased from 14.4 to 24.9, indicating some easing of the extreme oversold conditions.",
-            "Brookdale Senior Living's acquisition of Welltower properties suggests active REIT sector transactions."
-          ],
-          "price": 18.59
-        },
         {
           "call": "hold",
           "conviction": "medium",
@@ -979,20 +982,20 @@
             "Weyerhaeuser advanced timberland portfolio optimization via strategic non-core asset divestitures."
           ],
           "price": 19.01
+        },
+        {
+          "call": "hold",
+          "conviction": "medium",
+          "date": "2026-12-12",
+          "pointers": [
+            "SPRE fell 2.16% this week, managing a modest 0.97 outperformance against the broader benchmark.",
+            "Welltower launched a massive $7.5B equity distribution agreement, potentially capping near-term upside price momentum.",
+            "Weyerhaeuser and Janus Living displayed solid cost discipline and asset optimization amid soft housing demand."
+          ],
+          "price": 18.6
         }
       ],
       "UMMA": [
-        {
-          "call": "reduce",
-          "conviction": "medium",
-          "date": "2026-10-17",
-          "pointers": [
-            "UMMA significantly underperformed its benchmark this week, dropping -2.41% vs. benchmark's -0.28%.",
-            "RSI fell from 44.4 to 37.9, indicating continued weakening momentum and approaching oversold territory.",
-            "Despite positive news for TSM, major holdings like SK Hynix plunged, contributing to the ETF's decline."
-          ],
-          "price": 35.67
-        },
         {
           "call": "hold",
           "conviction": "medium",
@@ -1069,9 +1072,20 @@
             "Key holdings like Samsung and SK Hynix benefited from positive tech and robotics catalysts."
           ],
           "price": 33.83
+        },
+        {
+          "call": "hold",
+          "conviction": "medium",
+          "date": "2026-12-12",
+          "pointers": [
+            "UMMA dropped 3.78% this week, underperforming the benchmark loss of 3.13% amid broader market pullback.",
+            "RSI softened from 48.9 to 41.4, while trading volume dried up to 0.51x the 20-day average.",
+            "Key tech holdings like TSMC and Samsung continue to show strong underlying fundamentals despite near-term headwinds."
+          ],
+          "price": 32.55
         }
       ]
     }
   },
-  "updated": "2026-12-11T11:54:40+00:00"
+  "updated": "2026-12-12T12:09:49+00:00"
 }
