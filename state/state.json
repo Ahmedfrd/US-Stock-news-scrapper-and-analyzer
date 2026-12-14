@@ -1,15 +1,8 @@
 {
   "market": {
-    "last_window_end": "2026-12-12T12:00:47+00:00"
+    "last_window_end": "2026-12-14T10:19:52+00:00"
   },
   "picks": [
-    {
-      "call": "accumulate",
-      "catalyst": "Analyst upgrade (Tue 27 Oct)",
-      "date": "2026-10-28",
-      "price": 342.33,
-      "ticker": "AVGO"
-    },
     {
       "call": "accumulate",
       "catalyst": "Crocs lifted its full-year guidance following a third-quarter beat (Thu 29 Oct)",
@@ -632,6 +625,20 @@
       "date": "2026-12-12",
       "price": 161.28,
       "ticker": "SHOP"
+    },
+    {
+      "call": "accumulate",
+      "catalyst": "Posted higher growth and launched a new billion-dollar program, causing shares to rocket 32%",
+      "date": "2026-12-14",
+      "price": 26.72,
+      "ticker": "CHWY"
+    },
+    {
+      "call": "reduce",
+      "catalyst": "AstraZeneca reportedly nears a $10 billion takeover deal for the biotech company with a potential $4.3 billion blockbuster drug",
+      "date": "2026-12-14",
+      "price": 125.67,
+      "ticker": "RYTM"
     }
   ],
   "portfolio": {
@@ -1087,5 +1094,5 @@
       ]
     }
   },
-  "updated": "2026-12-12T12:09:49+00:00"
+  "updated": "2026-12-14T10:21:04+00:00"
 }
