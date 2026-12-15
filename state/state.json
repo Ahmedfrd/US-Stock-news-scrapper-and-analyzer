@@ -1,29 +1,8 @@
 {
   "market": {
-    "last_window_end": "2026-12-14T10:19:52+00:00"
+    "last_window_end": "2026-12-15T16:18:35+00:00"
   },
   "picks": [
-    {
-      "call": "accumulate",
-      "catalyst": "Crocs lifted its full-year guidance following a third-quarter beat (Thu 29 Oct)",
-      "date": "2026-10-30",
-      "price": 150.26,
-      "ticker": "CROX"
-    },
-    {
-      "call": "hold",
-      "catalyst": "DoorDash struck a $17 billion deal for US rival Instacart (Thu 29 Oct)",
-      "date": "2026-10-30",
-      "price": 179.0,
-      "ticker": "DASH"
-    },
-    {
-      "call": "hold",
-      "catalyst": "Microsoft plans to raise $25 billion in debt to fund its AI buildout (Fri 30 Oct)",
-      "date": "2026-10-30",
-      "price": 530.14,
-      "ticker": "MSFT"
-    },
     {
       "call": "avoid",
       "catalyst": "Reddit's stock fell 29% to a new 52-week low on Friday after issuing weak Q4 guidance and reporting a significant drop in search referral traffic in Q3.",
@@ -639,6 +618,20 @@
       "date": "2026-12-14",
       "price": 125.67,
       "ticker": "RYTM"
+    },
+    {
+      "call": "accumulate",
+      "catalyst": "Cloudflare landed an $8.6\u202fB AI deal, its biggest ever, lifting the stock 7.95% (Yahoo Finance, 15 Dec).",
+      "date": "2026-12-15",
+      "price": 336.5951,
+      "ticker": "NET"
+    },
+    {
+      "call": "accumulate",
+      "catalyst": "FDA approved Novartis\u2019s Khondaya for severe Sj\u00f6gren\u2019s disease, a positive regulatory event (Quantisnow, 15 Dec).",
+      "date": "2026-12-15",
+      "price": 149.57,
+      "ticker": "NVS"
     }
   ],
   "portfolio": {
@@ -1094,5 +1087,5 @@
       ]
     }
   },
-  "updated": "2026-12-14T10:21:04+00:00"
+  "updated": "2026-12-15T16:24:35+00:00"
 }
