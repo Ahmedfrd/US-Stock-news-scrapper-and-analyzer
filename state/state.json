@@ -1,22 +1,8 @@
 {
   "market": {
-    "last_window_end": "2026-12-15T16:18:35+00:00"
+    "last_window_end": "2026-12-16T10:00:01+00:00"
   },
   "picks": [
-    {
-      "call": "avoid",
-      "catalyst": "Reddit's stock fell 29% to a new 52-week low on Friday after issuing weak Q4 guidance and reporting a significant drop in search referral traffic in Q3.",
-      "date": "2026-10-31",
-      "price": 91.73,
-      "ticker": "RDDT"
-    },
-    {
-      "call": "reduce",
-      "catalyst": "Stryker cut its full-year guidance after missing Q3 revenue expectations, leading BMO to cut its stock price target.",
-      "date": "2026-10-31",
-      "price": 291.86,
-      "ticker": "SYK"
-    },
     {
       "call": "hold",
       "catalyst": "Veralto (VLTO) Jumps After Earnings, Is The Upside Already Priced In? (Sun 01 Nov 10:13 UTC)",
@@ -1087,5 +1073,5 @@
       ]
     }
   },
-  "updated": "2026-12-15T16:24:35+00:00"
+  "updated": "2026-12-16T10:00:38+00:00"
 }
