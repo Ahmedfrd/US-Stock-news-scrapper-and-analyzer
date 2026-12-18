@@ -1,29 +1,8 @@
 {
   "market": {
-    "last_window_end": "2026-12-17T02:55:00+00:00"
+    "last_window_end": "2026-12-18T01:51:05+00:00"
   },
   "picks": [
-    {
-      "call": "hold",
-      "catalyst": "Veralto (VLTO) Jumps After Earnings, Is The Upside Already Priced In? (Sun 01 Nov 10:13 UTC)",
-      "date": "2026-11-02",
-      "price": 111.1,
-      "ticker": "VLTO"
-    },
-    {
-      "call": "hold",
-      "catalyst": "Columbia Sportswear Stock Earnings Beat Raises Full Year Outlook (Sun 01 Nov 13:16 UTC)",
-      "date": "2026-11-02",
-      "price": 67.54,
-      "ticker": "COLM"
-    },
-    {
-      "call": "hold",
-      "catalyst": "Vertex Pharmaceuticals Q3 2026 Earnings Preview (Sun 01 Nov 22:35 UTC)",
-      "date": "2026-11-02",
-      "price": 558.88,
-      "ticker": "VRTX"
-    },
     {
       "call": "accumulate",
       "catalyst": "Phillip Securities upgraded the stock to Buy with a $330 target on Mon 02 Nov.",
@@ -632,6 +611,27 @@
       "date": "2026-12-17",
       "price": 287.42,
       "ticker": "JBL"
+    },
+    {
+      "call": "hold",
+      "catalyst": "Phase 2 clinical trial results showing encouraging data for its experimental cancer vaccine developed with Merck in bladder cancer on 17 Dec",
+      "date": "2026-12-18",
+      "price": 242.05,
+      "ticker": "MRNA"
+    },
+    {
+      "call": "hold",
+      "catalyst": "Q1 earnings report featuring a massive revenue surge alongside a $25 billion Marcy packaging plan announced on 17 Dec",
+      "date": "2026-12-18",
+      "price": 859.81,
+      "ticker": "MU"
+    },
+    {
+      "call": "hold",
+      "catalyst": "Q2 earnings release showing a 29% sales drop in Greater China and overall revenue declines on 17 Dec",
+      "date": "2026-12-18",
+      "price": 34.01,
+      "ticker": "NKE"
     }
   ],
   "portfolio": {
@@ -1087,5 +1087,5 @@
       ]
     }
   },
-  "updated": "2026-12-17T03:02:39+00:00"
+  "updated": "2026-12-18T01:53:18+00:00"
 }
