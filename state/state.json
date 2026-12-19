@@ -1,22 +1,8 @@
 {
   "market": {
-    "last_window_end": "2026-12-18T01:51:05+00:00"
+    "last_window_end": "2026-12-19T01:46:26+00:00"
   },
   "picks": [
-    {
-      "call": "accumulate",
-      "catalyst": "Phillip Securities upgraded the stock to Buy with a $330 target on Mon 02 Nov.",
-      "date": "2026-11-03",
-      "price": 245.63,
-      "ticker": "AMZN"
-    },
-    {
-      "call": "accumulate",
-      "catalyst": "Upwork surged 10.5% on Mon 02 Nov due to an earnings beat and solid guidance.",
-      "date": "2026-11-03",
-      "price": 9.72,
-      "ticker": "UPWK"
-    },
     {
       "call": "hold",
       "catalyst": "GE Vernova was among market cap stock movers on Tuesday, indicating positive momentum.",
@@ -632,22 +618,18 @@
       "date": "2026-12-18",
       "price": 34.01,
       "ticker": "NKE"
+    },
+    {
+      "call": "hold",
+      "catalyst": "Darden Restaurants reported fiscal Q2 results on Friday 18 Dec 2026 featuring 3% same-store sales growth, a top-line sales beat, a raised full-year earnings for",
+      "date": "2026-12-19",
+      "price": 245.37,
+      "ticker": "DRI"
     }
   ],
   "portfolio": {
     "verdicts": {
       "ELS": [
-        {
-          "call": "hold",
-          "conviction": "medium",
-          "date": "2026-10-24",
-          "pointers": [
-            "Q3 results showed solid 6.7% core NOI growth and met FFO guidance, stabilizing the stock.",
-            "RBC Capital reiterated its Buy rating and $68 target, signaling continued analyst confidence.",
-            "Despite positive news, the stock saw volatile trading and ended the week down slightly."
-          ],
-          "price": 60.84
-        },
         {
           "call": "hold",
           "conviction": "medium",
@@ -723,20 +705,20 @@
             "Stretched valuation metrics like a 4.34 PEG and negative earnings growth continue to offset high profit quality scores."
           ],
           "price": 62.27
-        }
-      ],
-      "HLAL": [
+        },
         {
           "call": "hold",
           "conviction": "medium",
-          "date": "2026-10-24",
+          "date": "2026-12-19",
           "pointers": [
-            "HLAL underperformed its benchmark this week, with a -1.12% return vs -0.43% for the benchmark.",
-            "Rising oil prices and inflation fears ahead of the Fed meeting next week impacted broader market sentiment.",
-            "The fund's RSI dropped to 36.9, indicating continued loss of momentum and nearing oversold territory."
+            "ELS underperformed the broader benchmark by 3.13 points this week on above-average volume, showing relative weakness.",
+            "The stock continues to trade sideways near the 50-day moving average amid a lack of company-specific catalysts.",
+            "High profitability metrics like ROE and net margins remain balanced against a stretched valuation and negative earnings growth."
           ],
-          "price": 72.51
-        },
+          "price": 61.33
+        }
+      ],
+      "HLAL": [
         {
           "call": "reduce",
           "conviction": "medium",
@@ -813,20 +795,20 @@
             "Top tech holdings face scrutiny over AI valuations, though megacap leaders remain structurally well-positioned."
           ],
           "price": 64.3
-        }
-      ],
-      "LLY": [
+        },
         {
           "call": "accumulate",
           "conviction": "medium",
-          "date": "2026-10-24",
+          "date": "2026-12-19",
           "pointers": [
-            "LLY's new $5B manufacturing hub in Richmond signals long-term capacity expansion for key drugs.",
-            "J.P. Morgan projects a $22B emerging market weight-loss drug opportunity by 2035, benefiting LLY.",
-            "Despite a Friday dip, LLY outperformed the benchmark this week, maintaining strong momentum."
+            "HLAL rebounded strongly this week, gaining 3.80% and outperforming the benchmark's 2.22% advance.",
+            "RSI recovered sharply from oversold levels, climbing from 34.7 to 48.7 over the week.",
+            "Megacap tech holdings showed resilience despite broader sector volatility and semiconductor crosscurrents."
           ],
-          "price": 1273.46
-        },
+          "price": 66.31
+        }
+      ],
+      "LLY": [
         {
           "call": "accumulate",
           "conviction": "medium",
@@ -903,20 +885,20 @@
             "The stock pulled back 3.46% alongside broader market weakness, offering an attractive entry point into fundamental strength."
           ],
           "price": 1374.86
+        },
+        {
+          "call": "accumulate",
+          "conviction": "medium",
+          "date": "2026-12-19",
+          "pointers": [
+            "Novo's FDA approval of Glemway introduced a new obesity competitor, pulling LLY shares down 3.28% this week.",
+            "Morgan Stanley raised its price target to $1,795, highlighting early-innings upside for weight-loss drugs and the Foundayo pill.",
+            "Fundamental strength remains unmatched with 38.6% revenue growth and an AI research deal deepening the discovery pipeline."
+          ],
+          "price": 1315.0
         }
       ],
       "SPRE": [
-        {
-          "call": "hold",
-          "conviction": "medium",
-          "date": "2026-10-24",
-          "pointers": [
-            "SPRE underperformed its benchmark this week, with a -1.20% return vs. -0.43% for the benchmark.",
-            "Welltower and Equinix Q3 earnings are anticipated to show growth, but Weyerhaeuser expects a decline.",
-            "EastGroup Properties beat Q3 FFO expectations and raised guidance, yet its stock still slipped this week."
-          ],
-          "price": 18.485
-        },
         {
           "call": "accumulate",
           "conviction": "medium",
@@ -993,20 +975,20 @@
             "Weyerhaeuser and Janus Living displayed solid cost discipline and asset optimization amid soft housing demand."
           ],
           "price": 18.6
-        }
-      ],
-      "UMMA": [
+        },
         {
           "call": "hold",
           "conviction": "medium",
-          "date": "2026-10-24",
+          "date": "2026-12-19",
           "pointers": [
-            "UMMA outperformed its benchmark this week (+0.23 pts), breaking a streak of underperformance.",
-            "RSI rebounded from 34.3 to 36.9, suggesting a potential stabilization after recent declines.",
-            "Mixed news for top holdings: TSM fell despite record profit, while SK Hynix jumped on IPO news."
+            "SPRE gained a modest 0.65% this week, lagging the broader market benchmark which advanced 2.22%.",
+            "Trading volume remained subdued at 0.49x the 20-day average, signaling a lack of institutional buying pressure.",
+            "RSI ticked up from 40.2 to 45.7, yet the fund remains anchored in a clear downward trend."
           ],
-          "price": 35.1
-        },
+          "price": 18.69
+        }
+      ],
+      "UMMA": [
         {
           "call": "hold",
           "conviction": "medium",
@@ -1083,9 +1065,20 @@
             "Key tech holdings like TSMC and Samsung continue to show strong underlying fundamentals despite near-term headwinds."
           ],
           "price": 32.55
+        },
+        {
+          "call": "hold",
+          "conviction": "medium",
+          "date": "2026-12-19",
+          "pointers": [
+            "UMMA gained 1.45% this week, recovering modestly to 32.90, though underperforming the benchmark's 2.22% advance.",
+            "RSI rebounded from 40.4 to 46.9 despite light trading volume running at 0.46x the 20-day average.",
+            "Mixed tech news involving top holdings like Samsung and SK hynix weighed on relative weekly momentum."
+          ],
+          "price": 32.9
         }
       ]
     }
   },
-  "updated": "2026-12-18T01:53:18+00:00"
+  "updated": "2026-12-19T01:54:19+00:00"
 }
