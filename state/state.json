@@ -1,43 +1,8 @@
 {
   "market": {
-    "last_window_end": "2026-12-19T01:46:26+00:00"
+    "last_window_end": "2026-12-21T01:40:15+00:00"
   },
   "picks": [
-    {
-      "call": "hold",
-      "catalyst": "GE Vernova was among market cap stock movers on Tuesday, indicating positive momentum.",
-      "date": "2026-11-04",
-      "price": 918.2,
-      "ticker": "GEV"
-    },
-    {
-      "call": "hold",
-      "catalyst": "Xometry, Inc. Stock 12\u2011Month Price Target Raised to $113.58, Implies 19% Upside.",
-      "date": "2026-11-04",
-      "price": 111.29,
-      "ticker": "XMTR"
-    },
-    {
-      "call": "accumulate",
-      "catalyst": "Duolingo stock soared 26% on Wednesday, November 4, due to strong user growth and monetization plans, following an analyst upgrade.",
-      "date": "2026-11-05",
-      "price": 161.27,
-      "ticker": "DUOL"
-    },
-    {
-      "call": "hold",
-      "catalyst": "Microsoft climbed 7% to hit a new 52-week high on Wednesday, November 4, leading mega-cap stock movers.",
-      "date": "2026-11-05",
-      "price": 555.8,
-      "ticker": "MSFT"
-    },
-    {
-      "call": "accumulate",
-      "catalyst": "Wayfair sales jumped 10% in the third quarter, its strongest quarter since the pandemic, as the retailer said it's winning share of a sluggish market, causing t",
-      "date": "2026-11-05",
-      "price": 123.56,
-      "ticker": "W"
-    },
     {
       "call": "hold",
       "catalyst": "Cloudflare's stock surged on a lifted full-year outlook and third-quarter revenue growth, driven by rising demand for automated AI protection (Thu 05 Nov 22:00 ",
@@ -625,6 +590,20 @@
       "date": "2026-12-19",
       "price": 245.37,
       "ticker": "DRI"
+    },
+    {
+      "call": "hold",
+      "catalyst": "Nvidia is helping develop a research center with Israel\u2019s Sheba medical center and facing new Senate export-control legislation.",
+      "date": "2026-12-21",
+      "price": 141.22,
+      "ticker": "NVDA"
+    },
+    {
+      "call": "hold",
+      "catalyst": "RF Industries released its Q4 2026 earnings preview.",
+      "date": "2026-12-21",
+      "price": 8.79,
+      "ticker": "RFIL"
     }
   ],
   "portfolio": {
@@ -1080,5 +1059,5 @@
       ]
     }
   },
-  "updated": "2026-12-19T01:54:19+00:00"
+  "updated": "2026-12-21T02:01:34+00:00"
 }
