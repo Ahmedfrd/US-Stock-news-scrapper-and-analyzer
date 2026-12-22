@@ -1,22 +1,8 @@
 {
   "market": {
-    "last_window_end": "2026-12-21T01:40:15+00:00"
+    "last_window_end": "2026-12-22T03:36:23+00:00"
   },
   "picks": [
-    {
-      "call": "hold",
-      "catalyst": "Cloudflare's stock surged on a lifted full-year outlook and third-quarter revenue growth, driven by rising demand for automated AI protection (Thu 05 Nov 22:00 ",
-      "date": "2026-11-06",
-      "price": 244.51,
-      "ticker": "NET"
-    },
-    {
-      "call": "hold",
-      "catalyst": "Elon Musk's Tesla and SpaceX lost over $420 billion in combined market cap after midterms, with investors concerned about new congressional probes and stricter ",
-      "date": "2026-11-06",
-      "price": 343.69,
-      "ticker": "TSLA"
-    },
     {
       "call": "hold",
       "catalyst": "FDA Approval for RYBREVANT FASPRO issued to JANSSEN BIOTECH for treating head and neck cancer (Fri 06 Nov 20:46 UTC)",
@@ -604,6 +590,13 @@
       "date": "2026-12-21",
       "price": 8.79,
       "ticker": "RFIL"
+    },
+    {
+      "call": "buy",
+      "catalyst": "A joint venture between AT&T, Verizon, and T-Mobile partnered with AST SpaceMobile as its direct-to-device satellite technology partner on Monday, December 21.",
+      "date": "2026-12-22",
+      "price": 32.83,
+      "ticker": "ASTS"
     }
   ],
   "portfolio": {
@@ -1059,5 +1052,5 @@
       ]
     }
   },
-  "updated": "2026-12-21T02:01:34+00:00"
+  "updated": "2026-12-22T03:37:08+00:00"
 }
