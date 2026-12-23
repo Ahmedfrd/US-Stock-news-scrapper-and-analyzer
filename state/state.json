@@ -1,22 +1,8 @@
 {
   "market": {
-    "last_window_end": "2026-12-22T03:36:23+00:00"
+    "last_window_end": "2026-12-23T02:59:00+00:00"
   },
   "picks": [
-    {
-      "call": "hold",
-      "catalyst": "FDA Approval for RYBREVANT FASPRO issued to JANSSEN BIOTECH for treating head and neck cancer (Fri 06 Nov 20:46 UTC)",
-      "date": "2026-11-07",
-      "price": 276.22,
-      "ticker": "JNJ"
-    },
-    {
-      "call": "accumulate",
-      "catalyst": "Coherent Surges 13% as Investors Revisit $20 Billion AI Deal After Sell-Off (Fri 06 Nov 19:10 UTC)",
-      "date": "2026-11-07",
-      "price": 192.81,
-      "ticker": "COHR"
-    },
     {
       "call": "hold",
       "catalyst": "FOX Corporation completed its acquisition of Roku for $22 billion (Sun 08 Nov 17:29 UTC)",
@@ -597,6 +583,27 @@
       "date": "2026-12-22",
       "price": 32.83,
       "ticker": "ASTS"
+    },
+    {
+      "call": "accumulate",
+      "catalyst": "Q2 FY2027 revenue fell and the stock slid despite a PEO surge and raised guidance",
+      "date": "2026-12-23",
+      "price": 109.5,
+      "ticker": "PAYX"
+    },
+    {
+      "call": "accumulate",
+      "catalyst": "Activist fund Elliott took a major stake, arguing the cement giant's value is not reflected in its price amid a roofing spinoff debate",
+      "date": "2026-12-23",
+      "price": 45.22,
+      "ticker": "AMRZ"
+    },
+    {
+      "call": "hold",
+      "catalyst": "Termination of NBA star Kevin Durant's lifetime endorsement deal sparked a legal dispute and followed an 11% revenue fall and lowered Wall Street targets",
+      "date": "2026-12-23",
+      "price": 32.62,
+      "ticker": "NKE"
     }
   ],
   "portfolio": {
@@ -1052,5 +1059,5 @@
       ]
     }
   },
-  "updated": "2026-12-22T03:37:08+00:00"
+  "updated": "2026-12-23T03:00:22+00:00"
 }
