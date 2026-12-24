@@ -1,6 +1,6 @@
 {
   "market": {
-    "last_window_end": "2026-12-23T02:59:00+00:00"
+    "last_window_end": "2026-12-24T02:58:16+00:00"
   },
   "picks": [
     {
@@ -604,6 +604,20 @@
       "date": "2026-12-23",
       "price": 32.62,
       "ticker": "NKE"
+    },
+    {
+      "call": "accumulate",
+      "catalyst": "Brad Gerstner resumed buying Nvidia after price fell, calling it \u201ctoo cheap to ignore\u201d on 21\u202fDec",
+      "date": "2026-12-24",
+      "price": 140.81,
+      "ticker": "NVDA"
+    },
+    {
+      "call": "accumulate",
+      "catalyst": "Chewy beat earnings and announced a $1.25\u202fbn share buyback on 20\u202fDec",
+      "date": "2026-12-24",
+      "price": 26.89,
+      "ticker": "CHWY"
     }
   ],
   "portfolio": {
@@ -1059,5 +1073,5 @@
       ]
     }
   },
-  "updated": "2026-12-23T03:00:22+00:00"
+  "updated": "2026-12-24T03:01:20+00:00"
 }
