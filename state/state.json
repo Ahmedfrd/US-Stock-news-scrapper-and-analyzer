@@ -1,22 +1,8 @@
 {
   "market": {
-    "last_window_end": "2026-12-24T02:58:16+00:00"
+    "last_window_end": "2026-12-25T02:50:34+00:00"
   },
   "picks": [
-    {
-      "call": "hold",
-      "catalyst": "FOX Corporation completed its acquisition of Roku for $22 billion (Sun 08 Nov 17:29 UTC)",
-      "date": "2026-11-09",
-      "price": 160.52,
-      "ticker": "ROKU"
-    },
-    {
-      "call": "accumulate",
-      "catalyst": "Vir Biotechnology reported positive hepatitis results, showing early signs of a possible cure (Sun 08 Nov 23:27 UTC)",
-      "date": "2026-11-09",
-      "price": 12.21,
-      "ticker": "VIR"
-    },
     {
       "call": "hold",
       "catalyst": "Shares surged to a 52-week high after Q3 earnings (Mon 09 Nov)",
@@ -618,6 +604,20 @@
       "date": "2026-12-24",
       "price": 26.89,
       "ticker": "CHWY"
+    },
+    {
+      "call": "hold",
+      "catalyst": "Piper Sandler called a grid rule milder than feared, driving Generac stock up 6.4% on December 24.",
+      "date": "2026-12-25",
+      "price": 239.55,
+      "ticker": "GNRC"
+    },
+    {
+      "call": "hold",
+      "catalyst": "Jefferies raised its price target for Merck to $181 on December 24, following prior FDA priority status for its personalized cancer vaccine with Moderna.",
+      "date": "2026-12-25",
+      "price": 138.86,
+      "ticker": "MRK"
     }
   ],
   "portfolio": {
@@ -1073,5 +1073,5 @@
       ]
     }
   },
-  "updated": "2026-12-24T03:01:20+00:00"
+  "updated": "2026-12-25T02:56:22+00:00"
 }
