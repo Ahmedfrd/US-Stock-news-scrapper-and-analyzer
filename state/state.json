@@ -1,22 +1,8 @@
 {
   "market": {
-    "last_window_end": "2026-12-25T02:50:34+00:00"
+    "last_window_end": "2026-12-26T02:41:17+00:00"
   },
   "picks": [
-    {
-      "call": "hold",
-      "catalyst": "Shares surged to a 52-week high after Q3 earnings (Mon 09 Nov)",
-      "date": "2026-11-10",
-      "price": 30.21,
-      "ticker": "WRBY"
-    },
-    {
-      "call": "hold",
-      "catalyst": "Stock rose overnight after a Q3 beat (Tue 10 Nov)",
-      "date": "2026-11-10",
-      "price": 14.93,
-      "ticker": "TTD"
-    },
     {
       "call": "hold",
       "catalyst": "The Trade Desk (TTD) jumped +15.47% after Q3 results showed revenue topped estimates.",
@@ -618,22 +604,25 @@
       "date": "2026-12-25",
       "price": 138.86,
       "ticker": "MRK"
+    },
+    {
+      "call": "accumulate",
+      "catalyst": "Michael Burry initiated a position in Broadcom driven by its AI chip revenue surging 245%",
+      "date": "2026-12-26",
+      "price": 398.38,
+      "ticker": "AVGO"
+    },
+    {
+      "call": "hold",
+      "catalyst": "Market tracking data indicated Starbucks is on track to outperform McDonald's stock for the first time since 2020",
+      "date": "2026-12-26",
+      "price": 106.66,
+      "ticker": "SBUX"
     }
   ],
   "portfolio": {
     "verdicts": {
       "ELS": [
-        {
-          "call": "hold",
-          "conviction": "medium",
-          "date": "2026-10-31",
-          "pointers": [
-            "Q4 dividend declaration reinforces stable cash flow and commitment to shareholder returns.",
-            "CEO transition introduces uncertainty, but underlying demographic trends support long-term demand.",
-            "Stock price declined this week, breaking below key moving averages, indicating short-term weakness."
-          ],
-          "price": 59.03
-        },
         {
           "call": "hold",
           "conviction": "medium",
@@ -709,20 +698,19 @@
             "High profitability metrics like ROE and net margins remain balanced against a stretched valuation and negative earnings growth."
           ],
           "price": 61.33
+        },
+        {
+          "call": "hold",
+          "conviction": "medium",
+          "date": "2026-12-26",
+          "pointers": [
+            "ELS rallied 4.03% this week, outperforming the benchmark and reversing prior relative weakness on above-average volume.",
+            "Valuation remains a hurdle with an elevated forward P/E of 29.29 despite strong profitability metrics and high ROE."
+          ],
+          "price": 63.78
         }
       ],
       "HLAL": [
-        {
-          "call": "reduce",
-          "conviction": "medium",
-          "date": "2026-10-31",
-          "pointers": [
-            "HLAL significantly underperformed its benchmark this week, dropping 1.37% vs -0.56% for the benchmark.",
-            "Key holdings like NVDA and GOOGL faced selling pressure, with NVDA losing its top market cap spot to AAPL.",
-            "The fund's RSI dropped further to 35.2, indicating continued negative momentum and nearing oversold conditions."
-          ],
-          "price": 71.52
-        },
         {
           "call": "reduce",
           "conviction": "medium",
@@ -799,20 +787,20 @@
             "Megacap tech holdings showed resilience despite broader sector volatility and semiconductor crosscurrents."
           ],
           "price": 66.31
+        },
+        {
+          "call": "hold",
+          "conviction": "medium",
+          "date": "2026-12-26",
+          "pointers": [
+            "HLAL gained 2.44% this week, slightly lagging the benchmark's 2.93% advance amid steady volume.",
+            "RSI continued its recovery, rising from 48.7 to 54.2 as key tech holdings benefited from ongoing AI momentum.",
+            "Price remains below both the 50-day and 200-day moving averages, indicating lingering macro consolidation."
+          ],
+          "price": 67.927
         }
       ],
       "LLY": [
-        {
-          "call": "accumulate",
-          "conviction": "medium",
-          "date": "2026-10-31",
-          "pointers": [
-            "Q3 revenue surged 39% YoY, driven by Mounjaro and Zepbound, leading to a raised full-year outlook.",
-            "Analysts raised price targets to $1600+ and maintained bullish ratings, citing obesity drug leadership.",
-            "Stock hit new highs, up 11.31% this week, reflecting strong market reception to earnings and guidance."
-          ],
-          "price": 1417.54
-        },
         {
           "call": "accumulate",
           "conviction": "medium",
@@ -889,20 +877,19 @@
             "Fundamental strength remains unmatched with 38.6% revenue growth and an AI research deal deepening the discovery pipeline."
           ],
           "price": 1315.0
-        }
-      ],
-      "SPRE": [
+        },
         {
           "call": "accumulate",
           "conviction": "medium",
-          "date": "2026-10-31",
+          "date": "2026-12-26",
           "pointers": [
-            "SPRE outperformed its benchmark this week, gaining +0.51% vs. -0.56% for the benchmark.",
-            "Equinix's record bookings and raised outlook, driven by AI demand, are positive for the fund.",
-            "EastGroup Properties' strong Q3 FFO guidance and strategic acquisitions highlight resilience in Sun Belt industrial REITs."
+            "Eli Lilly deployed roughly $34 billion in strategic acquisitions this year, expanding its pipeline across oncology, neuroscience, and immunology.",
+            "The stock rebounded 1.87% this week, supported by strong upcoming quarterly expectations anticipating 47% earnings growth."
           ],
-          "price": 18.58
-        },
+          "price": 1349.81
+        }
+      ],
+      "SPRE": [
         {
           "call": "accumulate",
           "conviction": "medium",
@@ -979,20 +966,20 @@
             "RSI ticked up from 40.2 to 45.7, yet the fund remains anchored in a clear downward trend."
           ],
           "price": 18.69
-        }
-      ],
-      "UMMA": [
+        },
         {
           "call": "hold",
           "conviction": "medium",
-          "date": "2026-10-31",
+          "date": "2026-12-26",
           "pointers": [
-            "UMMA outperformed its benchmark this week (+1.50 pts), driven by strong early-week gains.",
-            "RSI improved from 36.9 to 42.7, indicating a potential stabilization despite Friday's dip.",
-            "Mixed news for top holdings: SK Hynix reported strong Q3 results, while Samsung's earnings were reviewed."
+            "SPRE gained 2.68% this week, closely tracking broader real estate momentum as RSI recovered sharply to 63.5.",
+            "Key holdings like Equinix and Welltower continue delivering robust underlying fundamentals and favorable sector coverage.",
+            "Trading volume remains modest at 0.74x average, suggesting cautious institutional accumulation rather than aggressive buying."
           ],
-          "price": 35.43
-        },
+          "price": 19.19
+        }
+      ],
+      "UMMA": [
         {
           "call": "reduce",
           "conviction": "medium",
@@ -1069,9 +1056,20 @@
             "Mixed tech news involving top holdings like Samsung and SK hynix weighed on relative weekly momentum."
           ],
           "price": 32.9
+        },
+        {
+          "call": "hold",
+          "conviction": "medium",
+          "date": "2026-12-26",
+          "pointers": [
+            "UMMA edged up 0.12% this week, severely underperforming the benchmark's 2.93% advance.",
+            "Trading volume remained muted at 0.58x the 20-day average, signaling low conviction buying.",
+            "Top tech holdings faced mixed momentum and selling pressure, dragging down relative performance."
+          ],
+          "price": 32.94
         }
       ]
     }
   },
-  "updated": "2026-12-25T02:56:22+00:00"
+  "updated": "2026-12-26T02:43:50+00:00"
 }
