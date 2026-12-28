@@ -1,36 +1,8 @@
 {
   "market": {
-    "last_window_end": "2026-12-26T02:41:17+00:00"
+    "last_window_end": "2026-12-28T02:29:25+00:00"
   },
   "picks": [
-    {
-      "call": "hold",
-      "catalyst": "The Trade Desk (TTD) jumped +15.47% after Q3 results showed revenue topped estimates.",
-      "date": "2026-11-11",
-      "price": 15.42,
-      "ticker": "TTD"
-    },
-    {
-      "call": "accumulate",
-      "catalyst": "Carlsmed (CARL) beat Q3 estimates and raised its 2026 revenue guidance, leading to a +10.54% increase.",
-      "date": "2026-11-11",
-      "price": 14.71,
-      "ticker": "CARL"
-    },
-    {
-      "call": "hold",
-      "catalyst": "Nvidia's board is reportedly preparing to meet as soon as Wednesday to discuss CEO Jensen Huang's future at the company, following reports of an alleged affair ",
-      "date": "2026-11-12",
-      "price": 173.73,
-      "ticker": "NVDA"
-    },
-    {
-      "call": "accumulate",
-      "catalyst": "Riskified's growth breakout led to raised guidance again, as reported on Wednesday.",
-      "date": "2026-11-12",
-      "price": 10.37,
-      "ticker": "RSKD"
-    },
     {
       "call": "reduce",
       "catalyst": "CEO Jensen Huang resigns (Fri 13 Nov)",
@@ -618,6 +590,13 @@
       "date": "2026-12-26",
       "price": 106.66,
       "ticker": "SBUX"
+    },
+    {
+      "call": "buy",
+      "catalyst": "Received FDA approval for the Galleri multi-cancer early detection test.",
+      "date": "2026-12-28",
+      "price": 90.39,
+      "ticker": "GRAL"
     }
   ],
   "portfolio": {
@@ -1071,5 +1050,5 @@
       ]
     }
   },
-  "updated": "2026-12-26T02:43:50+00:00"
+  "updated": "2026-12-28T02:30:21+00:00"
 }
