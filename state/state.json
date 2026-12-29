@@ -1,29 +1,8 @@
 {
   "market": {
-    "last_window_end": "2026-12-28T02:29:25+00:00"
+    "last_window_end": "2026-12-29T04:29:46+00:00"
   },
   "picks": [
-    {
-      "call": "reduce",
-      "catalyst": "CEO Jensen Huang resigns (Fri 13 Nov)",
-      "date": "2026-11-13",
-      "price": 166.19,
-      "ticker": "NVDA"
-    },
-    {
-      "call": "accumulate",
-      "catalyst": "Cerebras announced a new deal with Microsoft (Fri 13 Nov)",
-      "date": "2026-11-13",
-      "price": 523.0,
-      "ticker": "MSFT"
-    },
-    {
-      "call": "hold",
-      "catalyst": "SpaceX and Tesla Merger Likely in About 4 Weeks (Dec)",
-      "date": "2026-11-13",
-      "price": 397.45,
-      "ticker": "TSLA"
-    },
     {
       "call": "hold",
       "catalyst": "Walmart (NASDAQ:WMT) Shares Up 1.5% on Analyst Upgrade (Fri 13 Nov 22:11 UTC)",
@@ -597,6 +576,13 @@
       "date": "2026-12-28",
       "price": 90.39,
       "ticker": "GRAL"
+    },
+    {
+      "call": "buy",
+      "catalyst": "IonQ soared 6% after hours following its announced inclusion in the S&P MidCap 400 Index.",
+      "date": "2026-12-29",
+      "price": 29.57,
+      "ticker": "IONQ"
     }
   ],
   "portfolio": {
@@ -1050,5 +1036,5 @@
       ]
     }
   },
-  "updated": "2026-12-28T02:30:21+00:00"
+  "updated": "2026-12-29T04:32:31+00:00"
 }
