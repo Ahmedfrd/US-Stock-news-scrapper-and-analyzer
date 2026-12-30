@@ -1,15 +1,8 @@
 {
   "market": {
-    "last_window_end": "2026-12-29T04:29:46+00:00"
+    "last_window_end": "2026-12-30T03:07:21+00:00"
   },
   "picks": [
-    {
-      "call": "hold",
-      "catalyst": "Walmart (NASDAQ:WMT) Shares Up 1.5% on Analyst Upgrade (Fri 13 Nov 22:11 UTC)",
-      "date": "2026-11-14",
-      "price": 128.09,
-      "ticker": "WMT"
-    },
     {
       "call": "hold",
       "catalyst": "Nvidia's Q3 earnings report on Tuesday and the growing calls for Jensen Huang to return as CEO following his resignation last week.",
@@ -583,6 +576,20 @@
       "date": "2026-12-29",
       "price": 29.57,
       "ticker": "IONQ"
+    },
+    {
+      "call": "hold",
+      "catalyst": "The U.S. Court of Appeals siding with Moderna in a patent litigation battle on 29 Dec",
+      "date": "2026-12-30",
+      "price": 3.145,
+      "ticker": "ABUS"
+    },
+    {
+      "call": "hold",
+      "catalyst": "Announcing plans on 29 Dec to test new food items in 2027 including pizza-inspired bites, bakery goods, and breakfast sandwiches",
+      "date": "2026-12-30",
+      "price": 107.82,
+      "ticker": "SBUX"
     }
   ],
   "portfolio": {
@@ -1036,5 +1043,5 @@
       ]
     }
   },
-  "updated": "2026-12-29T04:32:31+00:00"
+  "updated": "2026-12-30T03:08:54+00:00"
 }
