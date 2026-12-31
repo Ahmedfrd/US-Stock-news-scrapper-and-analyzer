@@ -1,6 +1,6 @@
 {
   "market": {
-    "last_window_end": "2026-12-30T03:07:21+00:00"
+    "last_window_end": "2026-12-31T03:13:51+00:00"
   },
   "picks": [
     {
@@ -590,6 +590,13 @@
       "date": "2026-12-30",
       "price": 107.82,
       "ticker": "SBUX"
+    },
+    {
+      "call": "hold",
+      "catalyst": "The FDA pushed its bezuclastinib review decision for rare mast-cell disorders to March 2027",
+      "date": "2026-12-31",
+      "price": 25.365,
+      "ticker": "COGT"
     }
   ],
   "portfolio": {
@@ -1043,5 +1050,5 @@
       ]
     }
   },
-  "updated": "2026-12-30T03:08:54+00:00"
+  "updated": "2026-12-31T03:14:44+00:00"
 }
