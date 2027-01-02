@@ -1,22 +1,8 @@
 {
   "market": {
-    "last_window_end": "2027-01-01T03:22:06+00:00"
+    "last_window_end": "2027-01-02T02:58:40+00:00"
   },
   "picks": [
-    {
-      "call": "hold",
-      "catalyst": "CEO Jensen Huang resigns (Tue 17 Nov 00:28 UTC)",
-      "date": "2026-11-17",
-      "price": 156.14,
-      "ticker": "NVDA"
-    },
-    {
-      "call": "hold",
-      "catalyst": "FDA rejects lung cancer drug (Mon 16 Nov 19:09 UTC)",
-      "date": "2026-11-17",
-      "price": 11.82,
-      "ticker": "SMMT"
-    },
     {
       "call": "hold",
       "catalyst": "Sellas Life Sciences stock tripled after positive Phase 3 cancer vaccine data on Tue 17 Nov.",
@@ -583,22 +569,18 @@
       "date": "2027-01-01",
       "price": 20.19,
       "ticker": "ERO"
+    },
+    {
+      "call": "avoid",
+      "catalyst": "Rosenblatt hiked its price target on Netskope to $48, citing strong Annual Recurring Revenue (ARR) growth.",
+      "date": "2027-01-02",
+      "price": 43.72,
+      "ticker": "NTSK"
     }
   ],
   "portfolio": {
     "verdicts": {
       "ELS": [
-        {
-          "call": "hold",
-          "conviction": "medium",
-          "date": "2026-11-07",
-          "pointers": [
-            "Stock surged +6.64% this week, outperforming the benchmark significantly and showing strong relative strength.",
-            "Insider buying by a director, though small, signals confidence at a lower price point.",
-            "Truist lowered its price target to $63, aligning with current levels and reflecting limited near-term upside."
-          ],
-          "price": 62.95
-        },
         {
           "call": "hold",
           "conviction": "medium",
@@ -673,20 +655,19 @@
             "Valuation remains a hurdle with an elevated forward P/E of 29.29 despite strong profitability metrics and high ROE."
           ],
           "price": 63.78
+        },
+        {
+          "call": "hold",
+          "conviction": "medium",
+          "date": "2027-01-02",
+          "pointers": [
+            "ELS dropped 3.43% this week on light volume, completely reversing last week's relative outperformance without news.",
+            "Fundamental strengths remain intact with a top-decile profit score and 22.3% ROE offsetting rich valuation multiples."
+          ],
+          "price": 61.29
         }
       ],
       "HLAL": [
-        {
-          "call": "reduce",
-          "conviction": "medium",
-          "date": "2026-11-07",
-          "pointers": [
-            "HLAL significantly underperformed its benchmark this week, dropping 7.89% vs -2.70%, with its RSI now at 26.9 (oversold).",
-            "Key holdings like NVDA and AVGO are showing strong AI-driven growth, but broader market sentiment is negative.",
-            "Meta's pause on data-scraping terms could impact AI development, a key theme for some holdings."
-          ],
-          "price": 67.61
-        },
         {
           "call": "hold",
           "conviction": "medium",
@@ -763,20 +744,20 @@
             "Price remains below both the 50-day and 200-day moving averages, indicating lingering macro consolidation."
           ],
           "price": 67.927
+        },
+        {
+          "call": "hold",
+          "conviction": "medium",
+          "date": "2027-01-02",
+          "pointers": [
+            "HLAL dropped 2.01% this week, underperforming the benchmark's 1.50% decline amid elevated volume of 1.43x the 20-day average.",
+            "RSI retreated from 53.0 to 46.6, reflecting renewed downward pressure as major tech components faced sector headwinds.",
+            "Price broke below short-term support, settling further underneath both the 50-day and 200-day moving averages."
+          ],
+          "price": 66.25
         }
       ],
       "LLY": [
-        {
-          "call": "accumulate",
-          "conviction": "medium",
-          "date": "2026-11-07",
-          "pointers": [
-            "New Hims & Hers partnership expands direct access for Zepbound and Foundayo, mirroring competitor strategy.",
-            "Despite weekly pullback, strong Q3 results and raised guidance continue to underpin long-term growth prospects.",
-            "Profitability remains exceptional, but high valuation and drug concentration warrant caution."
-          ],
-          "price": 1354.0
-        },
         {
           "call": "accumulate",
           "conviction": "medium",
@@ -852,20 +833,19 @@
             "The stock rebounded 1.87% this week, supported by strong upcoming quarterly expectations anticipating 47% earnings growth."
           ],
           "price": 1349.81
-        }
-      ],
-      "SPRE": [
+        },
         {
           "call": "accumulate",
           "conviction": "medium",
-          "date": "2026-11-07",
+          "date": "2027-01-02",
           "pointers": [
-            "SPRE significantly outperformed its benchmark this week, gaining +1.50% vs. -2.70% for the benchmark.",
-            "Welltower and Sun Communities showed strong pricing power and strategic asset management, driving FFO growth.",
-            "NextDC shares soared 51% after major stake purchases, indicating strong investor interest in data center REITs."
+            "Volume surged 53% YoY in Q3, cementing massive demand for Mounjaro and Zepbound despite price headwinds.",
+            "The stock closed out a tenth consecutive winning year, though near-term momentum remains muted on light holiday volume."
           ],
-          "price": 18.98
-        },
+          "price": 1326.73
+        }
+      ],
+      "SPRE": [
         {
           "call": "hold",
           "conviction": "medium",
@@ -942,20 +922,20 @@
             "Trading volume remains modest at 0.74x average, suggesting cautious institutional accumulation rather than aggressive buying."
           ],
           "price": 19.19
+        },
+        {
+          "call": "hold",
+          "conviction": "medium",
+          "date": "2027-01-02",
+          "pointers": [
+            "SPRE dropped 1.31% this week, slightly outperforming the broader benchmark loss of 1.50%.",
+            "RSI cooled significantly from 60.4 down to 48.0 alongside a surge in relative volume to 1.69x average.",
+            "Major holdings face mixed signals, with Welltower facing valuation pressures and Equinix dropping late in the week."
+          ],
+          "price": 18.83
         }
       ],
       "UMMA": [
-        {
-          "call": "reduce",
-          "conviction": "medium",
-          "date": "2026-11-07",
-          "pointers": [
-            "UMMA significantly underperformed its benchmark this week (-5.48 pts), with a sharp -8.18% decline.",
-            "RSI plunged from 52.2 to 30.7, indicating the fund is now oversold.",
-            "Key holdings like ASML saw declines, contributing to the fund's poor performance."
-          ],
-          "price": 33.45
-        },
         {
           "call": "hold",
           "conviction": "medium",
@@ -1032,9 +1012,20 @@
             "Top tech holdings faced mixed momentum and selling pressure, dragging down relative performance."
           ],
           "price": 32.94
+        },
+        {
+          "call": "hold",
+          "conviction": "medium",
+          "date": "2027-01-02",
+          "pointers": [
+            "UMMA fell 1.20% this week, managing to slightly outperform the broader benchmark's 1.50% drop amid holiday thinness.",
+            "Trading volume spiked to 1.4x the 20-day average this week, reflecting heightened year-end positioning and rebalancing.",
+            "Core semiconductor holdings like TSMC and SK Hynix continue driving underlying thesis, offsetting broader technical weakness."
+          ],
+          "price": 32.61
         }
       ]
     }
   },
-  "updated": "2027-01-01T03:22:50+00:00"
+  "updated": "2027-01-02T03:01:41+00:00"
 }
